@@ -1,0 +1,9 @@
+{  
+    "name": "Runner",   
+    "short_name": "Run", 
+    "lang": "en-US",     
+    "start_url": "/", 
+    "display": "standalone",  
+    "background_color": "white",   
+    "theme_color": "black" 
+    }
